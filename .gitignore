@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+data/
+*.pth      # remove this line if you purposely want to upload model files
